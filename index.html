@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Law Offices of Michael Ponder PLLC | Bilingual Immigration Attorney in Austin, TX</title>
+    <meta name="description"
+        content="Law Offices of Michael Ponder PLLC — Over 20 years guiding thousands of clients to a secure future in the U.S. Bilingual immigration attorney in Austin, TX. Hablamos Español." />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="assets/css2_51fb19152ac4.css" rel="stylesheet" />
+    <!-- Tailwind & Iconify -->
+    <script src="assets/resource_3fa48481346f.es"></script>
+    <script src="assets/iconify-icon_e19829e7f0e8.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: { navy: '#153860', gold: '#C4A470', light: '#F9F9F9', dark: '#0B1120' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        html,
+        body {
+            overflow: auto !important;
+            overflow-x: hidden !important;
+            height: auto !important;
+            min-height: 100% !important;
+            scroll-behavior: smooth !important;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-600 antialiased bg-white selection:bg-brand-navy selection:text-white pt-20">
+
+    <!-- ═══════════════════ HEADER ═══════════════════ -->
+    <header class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a class="flex flex-col z-50 relative" href="#">
+                <span class="font-serif text-xl font-bold text-brand-navy tracking-tight leading-none uppercase">Law
+                    Offices of Michael Ponder</span>
+                <span class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-medium pt-1"
+                    data-i18n="header_sub">Austin, TX • Immigration Law</span>
+            </a>
+            <nav class="hidden lg:flex items-center gap-6">
+                <a class="text-sm font-medium hover:text-brand-navy transition-colors" href="#about"
+                    data-i18n="nav_about">About</a>
+                <a class="text-sm font-medium hover:text-brand-navy transition-colors" href="#services"
+                    data-i18n="nav_services">Services</a>
+                <a class="text-sm font-medium hover:text-brand-navy transition-colors" href="#team"
+                    data-i18n="nav_team">Attorney</a>
+                <a class="text-sm font-medium hover:text-brand-navy transition-colors" href="#testimonials"
+                    data-i18n="nav_testimonials">Reviews</a>
+                <a class="text-sm font-medium hover:text-brand-navy transition-colors" href="#contact"
+                    data-i18n="nav_contact">Contact</a>
+                <a class="flex items-center gap-2 border border-brand-navy text-brand-navy py-2 px-5 rounded-sm text-sm font-medium hover:bg-brand-light transition-colors"
+                    href="tel:5123000810">
+                    <iconify-icon icon="solar:phone-calling-linear" width="18"></iconify-icon>
+                    (512) 300-0810
+                </a>
+                <a class="bg-brand-navy text-white text-sm font-medium px-6 py-2.5 rounded-sm hover:bg-slate-800 transition-colors shadow-lg shadow-brand-navy/20"
+                    href="#contact" data-i18n="nav_cta">Free Consultation</a>
+                <div class="flex space-x-2 text-sm font-bold text-brand-navy border-l border-slate-200 pl-4">
+                    <button id="btn-en" onclick="setLanguage('en')"
+                        class="hover:text-brand-gold transition-colors focus:outline-none">EN</button>
+                    <span class="text-slate-300">|</span>
+                    <button id="btn-es" onclick="setLanguage('es')"
+                        class="hover:text-brand-gold transition-colors focus:outline-none">ES</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section class="relative min-h-[90vh] flex items-center justify-center" id="hero">
+        <div class="absolute inset-0 z-0 bg-slate-900">
+            <img alt="Immigration law attorney Austin TX" class="w-full h-full object-cover opacity-50"
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=80" />
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/95 via-slate-900/80 to-slate-900/30"></div>
+        </div>
+        <div
+            class="relative z-10 max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-24">
+            <div class="text-white space-y-8">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-1.5 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+                    <span class="text-xs font-bold tracking-widest uppercase text-white/90"
+                        data-i18n="hero_badge">Austin, Texas • Over 20 Years of Experience</span>
+                </div>
+                <h1 class="text-4xl lg:text-5xl font-serif font-semibold leading-[1.1] tracking-tight text-shadow"
+                    data-i18n="hero_headline">
+                    Finding real solutions to your immigration challenges
+                </h1>
+                <p class="text-base lg:text-lg text-slate-200 leading-relaxed max-w-lg font-light"
+                    data-i18n="hero_subheadline">
+                    For over 20 years, we've guided thousands of clients through the process of building a secure future
+                    in the United States — and we can do the same for you.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a class="bg-brand-gold hover:bg-[#b39360] text-white text-center px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm transition-all duration-300 shadow-lg shadow-brand-gold/25"
+                        href="#contact" data-i18n="hero_cta1">
+                        Let's Talk About Your Case
+                    </a>
+                    <a class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white text-center px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm transition-all duration-300 flex items-center justify-center gap-2"
+                        href="tel:5123000810" data-i18n="hero_cta2">
+                        Call (512) 300-0810
+                    </a>
+                </div>
+                <!-- Rating + Bilingual badge -->
+                <div class="flex flex-wrap gap-3">
+                    <div
+                        class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-sm px-5 py-3">
+                        <div class="flex gap-0.5">
+                            <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                            <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                            <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                            <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                            <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        </div>
+                        <span class="text-white font-bold text-sm">5.0</span>
+                        <span class="text-white/60 text-xs border-l border-white/20 pl-3" data-i18n="hero_rating">Top
+                            Rated</span>
+                    </div>
+                    <div
+                        class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-sm px-5 py-3">
+                        <iconify-icon icon="solar:global-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <span class="text-white text-xs font-bold uppercase tracking-wider"
+                            data-i18n="hero_bilingual">Hablamos Español</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ AUTHORITY STRIP ═══════════════════ -->
+    <div class="bg-brand-navy py-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="flex flex-col items-center gap-3 p-4">
+                    <iconify-icon class="text-brand-gold" icon="solar:diploma-bold" width="36"></iconify-icon>
+                    <span class="text-white text-xs font-bold uppercase tracking-widest leading-snug max-w-[200px]"
+                        data-i18n="auth_1">Over 20 Years of Legal Experience</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 p-4">
+                    <iconify-icon class="text-brand-gold" icon="solar:users-group-two-rounded-bold"
+                        width="36"></iconify-icon>
+                    <span class="text-white text-xs font-bold uppercase tracking-widest leading-snug max-w-[200px]"
+                        data-i18n="auth_2">Thousands of Clients Guided to Success</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 p-4">
+                    <iconify-icon class="text-brand-gold" icon="solar:global-bold" width="36"></iconify-icon>
+                    <span class="text-white text-xs font-bold uppercase tracking-widest leading-snug max-w-[200px]"
+                        data-i18n="auth_3">Fully Bilingual Legal Team (English & Spanish)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <section class="py-24 bg-brand-light" id="about">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-brand-navy text-xs font-bold uppercase tracking-widest mb-3 block"
+                        data-i18n="about_tag">Two Decades of Dedication</span>
+                    <h2 class="font-serif text-4xl lg:text-5xl text-slate-900 mb-6 leading-tight"
+                        data-i18n="about_title">Honest Counsel. <em class="text-brand-navy not-italic">Real
+                            Results.</em></h2>
+                    <div class="w-16 h-0.5 bg-brand-gold mb-8"></div>
+                    <p class="text-slate-600 leading-relaxed mb-8 font-light text-lg" data-i18n="about_p1">
+                        When you come to us, you can count on an honest and straightforward assessment of your case.
+                        We'll explain your options clearly and walk you through each step — so you always know what's
+                        happening and what to expect.
+                    </p>
+                    <a class="inline-flex items-center gap-2 text-sm font-bold text-brand-navy border border-brand-navy px-8 py-3 rounded-sm uppercase tracking-wider hover:bg-brand-navy hover:text-white transition-all duration-300"
+                        href="#contact" data-i18n="about_btn">
+                        Schedule a Consultation
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="bg-white p-6 rounded-sm shadow-sm border border-slate-100 flex items-start gap-4">
+                        <div
+                            class="w-11 h-11 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:shield-check-bold" width="22"></iconify-icon>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm mb-1" data-i18n="about_b1_title">Honest
+                                Assessments</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about_b1">Honest and
+                                straightforward case assessments — no false promises, only clear and realistic guidance.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-sm shadow-sm border border-slate-100 flex items-start gap-4">
+                        <div
+                            class="w-11 h-11 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:global-bold" width="22"></iconify-icon>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm mb-1" data-i18n="about_b2_title">Fully Bilingual
+                                Representation</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about_b2">Bilingual
+                                representation (fluent in Spanish) for clear, direct communication with every client.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-sm shadow-sm border border-slate-100 flex items-start gap-4">
+                        <div
+                            class="w-11 h-11 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:diploma-bold" width="22"></iconify-icon>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm mb-1" data-i18n="about_b3_title">20+ Years of
+                                Experience</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about_b3">Over 20 years of
+                                dedicated experience guiding thousands of immigrants toward a secure life in the U.S.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ SERVICES ═══════════════════ -->
+    <section class="py-24 bg-white" id="services">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-navy text-xs font-bold uppercase tracking-widest mb-3 block"
+                    data-i18n="serv_tag">Immigration Services</span>
+                <h2 class="font-serif text-4xl text-slate-900" data-i18n="serv_title">Comprehensive Immigration
+                    Representation</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:users-group-two-rounded-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_1">Family-Based Immigration</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_1_desc">Guiding you
+                        through Green Cards and family petitions to keep your loved ones together.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:diploma-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_2">Citizenship & Naturalization
+                    </h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_2_desc">Navigating
+                        applications and certificates to grant you the peace of mind of U.S. citizenship.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:hand-stars-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_3">Humanitarian Relief</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_3_desc">
+                        Compassionate assistance with DACA, TPS, U-Visas, and VAWA self-petitions.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:shield-warning-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_4">Asylum Applications</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_4_desc">Dedicated
+                        advocacy for those seeking refuge and political asylum in the United States.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:case-round-minimalistic-bold" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_5">Employment-Based Visas</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_5_desc">Assisting
+                        professionals with work permits and employment-based adjustments of status.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 group border-t-2 border-transparent hover:border-brand-gold cursor-pointer flex flex-col">
+                    <div
+                        class="w-12 h-12 bg-brand-navy/5 text-brand-navy rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors duration-300">
+                        <iconify-icon icon="solar:gavel-linear" width="24"></iconify-icon>
+                    </div>
+                    <h3 class="font-serif text-xl text-slate-900 mb-3" data-i18n="srv_6">Removal (Deportation) Defense
+                    </h3>
+                    <p class="text-sm text-slate-500 leading-relaxed flex-grow mb-6" data-i18n="srv_6_desc">Aggressive
+                        legal defense to fight removal proceedings and keep you in the United States.</p>
+                    <a class="text-sm font-bold text-brand-navy uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all mt-auto"
+                        href="#contact" data-i18n="srv_cta">Consultation <iconify-icon
+                            icon="solar:arrow-right-linear"></iconify-icon></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ATTORNEY ═══════════════════ -->
+    <section class="py-24 bg-brand-light" id="team">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-navy text-xs font-bold uppercase tracking-widest mb-3 block"
+                    data-i18n="team_tag">Your Trusted Advocate</span>
+                <h2 class="font-serif text-4xl text-slate-900" data-i18n="team_title">Meet Attorney Michael Ponder</h2>
+            </div>
+            <!-- Single attorney — wider centered card -->
+            <div class="max-w-4xl mx-auto">
+                <div
+                    class="bg-white rounded-sm shadow-sm border border-slate-100 overflow-hidden grid grid-cols-1 md:grid-cols-2">
+                    <!-- Photo -->
+                    <div class="relative group overflow-hidden">
+                        <img src="https://images.squarespace-cdn.com/content/v1/54734c6ee4b00d40a45ad1c4/30e7bd63-b621-4844-8d56-92206e5b8605/Headshot+2025.JPG?format=2500w"
+                            alt="Michael Ponder"
+                            class="w-full h-full object-cover object-top min-h-[380px] grayscale group-hover:grayscale-0 transition-all duration-500"
+                            onerror="this.parentElement.innerHTML='<div class=\'w-full h-full min-h-[380px] bg-slate-200 flex items-center justify-center\'><iconify-icon icon=\'solar:user-bold\' class=\'text-slate-400\' width=\'80\'></iconify-icon></div>'" />
+                        <div
+                            class="absolute inset-0 bg-brand-navy/80 opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center p-10">
+                            <p class="text-white text-base font-light leading-relaxed text-center"
+                                data-i18n="team_1_hover">Practicing immigration law since 2005, Attorney Ponder speaks
+                                fluent Spanish to ensure direct, comfortable communication with every client he serves.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Bio -->
+                    <div class="p-10 flex flex-col justify-center">
+                        <div class="w-10 h-0.5 bg-brand-gold mb-6"></div>
+                        <h3 class="font-serif text-3xl text-slate-900 font-bold mb-2">Michael Ponder</h3>
+                        <p class="text-brand-gold font-bold text-xs uppercase tracking-wider mb-6"
+                            data-i18n="team_1_title">Founder & Immigration Attorney</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6" data-i18n="team_1_bio">
+                            Attorney Ponder earned his B.A. in Spanish from Tulane University and graduated Magna Cum
+                            Laude from Southern University Law Center. He has been dedicated exclusively to immigration
+                            law since 2005, helping thousands of clients obtain visas, residency, citizenship, and
+                            asylum.
+                        </p>
+                        <div class="space-y-2 mb-8">
+                            <div class="flex items-center gap-3 text-sm text-slate-600">
+                                <iconify-icon icon="solar:check-circle-bold" class="text-brand-gold flex-shrink-0"
+                                    width="18"></iconify-icon>
+                                <span data-i18n="team_1_focus">Family Immigration, Naturalization & Humanitarian
+                                    Visas</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-slate-600">
+                                <iconify-icon icon="solar:check-circle-bold" class="text-brand-gold flex-shrink-0"
+                                    width="18"></iconify-icon>
+                                <span data-i18n="team_1_lic">Licensed in Texas (2014) & Louisiana (2003)</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-slate-600">
+                                <iconify-icon icon="solar:check-circle-bold" class="text-brand-gold flex-shrink-0"
+                                    width="18"></iconify-icon>
+                                <span data-i18n="team_1_aila">Member, American Immigration Lawyers Association</span>
+                            </div>
+                        </div>
+                        <a class="inline-flex items-center gap-2 text-sm font-bold text-brand-navy border border-brand-navy px-8 py-3 rounded-sm uppercase tracking-wider hover:bg-brand-navy hover:text-white transition-all duration-300 w-fit"
+                            href="#contact" data-i18n="team_btn">Book a Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+    <section class="py-24 bg-white" id="testimonials">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-navy text-xs font-bold uppercase tracking-widest mb-3 block"
+                    data-i18n="test_tag">Client Testimonials</span>
+                <h2 class="font-serif text-4xl text-slate-900" data-i18n="test_title">What Clients Say</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-brand-light p-8 rounded-sm border border-slate-100 flex flex-col">
+                    <div class="flex gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                    </div>
+                    <blockquote class="text-slate-700 text-sm leading-relaxed italic flex-grow" data-i18n="test_1">
+                        "Attorney Ponder gave us an honest and straightforward assessment of our case. We always knew
+                        exactly where we stood and what to expect next."</blockquote>
+                    <div class="mt-6 pt-4 border-t border-slate-200">
+                        <span class="font-bold text-slate-900 text-sm">Verified Client</span>
+                        <p class="text-xs text-slate-500 mt-0.5" data-i18n="test_1_sub">Law Offices of Michael Ponder
+                            Client</p>
+                    </div>
+                </div>
+                <div class="bg-brand-light p-8 rounded-sm border border-slate-100 flex flex-col">
+                    <div class="flex gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                    </div>
+                    <blockquote class="text-slate-700 text-sm leading-relaxed italic flex-grow" data-i18n="test_2">"We
+                        were treated with care, diligence, and respect throughout the entire process. I can't recommend
+                        Attorney Ponder enough to anyone navigating immigration."</blockquote>
+                    <div class="mt-6 pt-4 border-t border-slate-200">
+                        <span class="font-bold text-slate-900 text-sm">Verified Client</span>
+                        <p class="text-xs text-slate-500 mt-0.5" data-i18n="test_2_sub">Law Offices of Michael Ponder
+                            Client</p>
+                    </div>
+                </div>
+                <div class="bg-brand-light p-8 rounded-sm border border-slate-100 flex flex-col">
+                    <div class="flex gap-1 mb-4">
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" class="text-brand-gold" width="16"></iconify-icon>
+                    </div>
+                    <blockquote class="text-slate-700 text-sm leading-relaxed italic flex-grow" data-i18n="test_3">
+                        "Timely, effective, and high-quality legal services. Attorney Ponder explained everything in
+                        Spanish and made this stressful process much easier."</blockquote>
+                    <div class="mt-6 pt-4 border-t border-slate-200">
+                        <span class="font-bold text-slate-900 text-sm">Verified Client</span>
+                        <p class="text-xs text-slate-500 mt-0.5" data-i18n="test_3_sub">Law Offices of Michael Ponder
+                            Client</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section class="py-24 bg-brand-navy text-white" id="contact">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+            <!-- Left Info -->
+            <div class="space-y-8">
+                <div>
+                    <span class="text-brand-gold text-xs font-bold uppercase tracking-widest mb-3 block"
+                        data-i18n="contact_tag">Take the First Step</span>
+                    <h2 class="font-serif text-4xl text-white mb-4" data-i18n="contact_title">Let's Talk About Your Case
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed font-light text-base" data-i18n="contact_trust">
+                        Attorney Michael Ponder offers in-person, Zoom, and phone consultations to fit your schedule.
+                        When you come to us, you receive an honest, clear assessment — and full support every step of
+                        the way.
+                    </p>
+                </div>
+                <div class="bg-slate-800/60 p-8 rounded-sm border border-slate-700 space-y-6">
+                    <h3 class="font-serif text-xl text-white" data-i18n="contact_details">Our Office</h3>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:map-point-bold"></iconify-icon>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-white text-sm mb-1"
+                                data-i18n="contact_addr_label">Address</span>
+                            <span class="text-slate-300 text-sm">5807 South 1st Street<br>Austin, TX 78745</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:phone-calling-bold"></iconify-icon>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-white text-sm mb-1"
+                                data-i18n="contact_phone_label">Phone</span>
+                            <a class="text-brand-gold hover:text-white transition-colors text-sm font-medium"
+                                href="tel:5123000810">(512) 300-0810</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:letter-bold"></iconify-icon>
+                        </div>
+                        <div>
+                            <span class="block font-semibold text-white text-sm mb-1"
+                                data-i18n="contact_email_label">Email</span>
+                            <a class="text-brand-gold hover:text-white transition-colors text-sm font-medium"
+                                href="mailto:mponder@ponderimmigration.com">mponder@ponderimmigration.com</a>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700">
+                        <a href="https://wa.me/15123000810"
+                            class="w-full bg-[#25D366] hover:bg-[#20b858] text-white flex items-center justify-center gap-2 font-bold py-3 px-4 rounded-sm transition-colors text-sm uppercase tracking-wide"
+                            data-i18n="contact_whatsapp">
+                            <iconify-icon icon="ic:baseline-whatsapp" width="22"></iconify-icon>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="bg-white rounded-sm shadow-2xl p-8 relative text-slate-800">
+                <div class="absolute top-0 left-0 w-full h-1.5 bg-brand-gold rounded-t-sm"></div>
+                <h3 class="font-serif text-2xl text-slate-900 mb-1" data-i18n="form_title">Schedule Your Consultation
+                </h3>
+                <p class="text-slate-500 mb-8 text-sm" data-i18n="form_sub">In-person, Zoom, or phone — your choice.</p>
+                <form class="space-y-5" onsubmit="event.preventDefault();">
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                            data-i18n="form_name">Full Name</label>
+                        <input
+                            class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors"
+                            required type="text" />
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                                data-i18n="form_phone">Phone</label>
+                            <input
+                                class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors"
+                                required type="tel" />
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                                data-i18n="form_email">Email</label>
+                            <input
+                                class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors"
+                                required type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                            data-i18n="form_case">Immigration Matter</label>
+                        <select
+                            class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors"
+                            required>
+                            <option value="" data-i18n="form_select_default">Select a service...</option>
+                            <option>Family-Based Immigration</option>
+                            <option>Citizenship & Naturalization</option>
+                            <option>Humanitarian Relief (DACA, TPS, U-Visa)</option>
+                            <option>Asylum Applications</option>
+                            <option>Employment-Based Visas</option>
+                            <option>Removal / Deportation Defense</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                            data-i18n="form_mode">Consultation Mode</label>
+                        <select
+                            class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors">
+                            <option>In-Person</option>
+                            <option>Zoom</option>
+                            <option>Phone</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase text-slate-500 tracking-wider"
+                            data-i18n="form_msg">Brief Description</label>
+                        <textarea
+                            class="w-full border border-slate-200 p-3 rounded-sm text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy/20 transition-colors"
+                            rows="3"></textarea>
+                    </div>
+                    <button
+                        class="w-full bg-brand-navy hover:bg-slate-800 text-white font-bold py-4 rounded-sm transition-colors uppercase tracking-widest text-sm shadow-lg"
+                        type="submit" data-i18n="form_btn">
+                        Let's Talk About Your Case
+                    </button>
+                    <p class="text-xs text-center text-slate-400 leading-tight" data-i18n="form_legal">No
+                        attorney-client relationship is formed until a formal agreement is signed.</p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="bg-brand-dark text-slate-400 py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left">
+            <div>
+                <span class="font-serif text-lg font-bold text-white uppercase block mb-2">Law Offices of Michael Ponder
+                    PLLC</span>
+                <p class="text-xs mt-3 tracking-widest text-brand-gold uppercase" data-i18n="footer_sub">Immigration
+                    Attorney · Austin, TX · Hablamos Español</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-4 text-xs" data-i18n="footer_links">Quick
+                    Links</h4>
+                <div class="flex flex-col space-y-2 text-sm">
+                    <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">About</a>
+                    <a href="#services" class="hover:text-white transition-colors" data-i18n="nav_services">Services</a>
+                    <a href="#" class="hover:text-white transition-colors" data-i18n="footer_privacy">Privacy Policy</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-4 text-xs" data-i18n="footer_contact_head">
+                    Contact</h4>
+                <div class="flex flex-col space-y-2 text-sm">
+                    <a href="tel:5123000810" class="hover:text-brand-gold transition-colors">(512) 300-0810</a>
+                    <a href="mailto:mponder@ponderimmigration.com"
+                        class="hover:text-brand-gold transition-colors">mponder@ponderimmigration.com</a>
+                    <a href="https://wa.me/15123000810" class="hover:text-[#25D366] transition-colors">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-10 pt-8 border-t border-white/10 text-center text-xs">
+            <p data-i18n="footer_copy">© 2026 Law Offices of Michael Ponder PLLC. All Rights Reserved. | Austin, Texas
+            </p>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════ TRANSLATION ENGINE ═══════════════════ -->
+    <script>
+        const translations = {
+            en: {
+                header_sub: "Austin, TX • Immigration Law",
+                nav_about: "About", nav_services: "Services", nav_team: "Attorney",
+                nav_testimonials: "Reviews", nav_contact: "Contact", nav_cta: "Free Consultation",
+                hero_badge: "Austin, Texas • Over 20 Years of Experience",
+                hero_headline: "Finding real solutions to your immigration challenges",
+                hero_subheadline: "For over 20 years, we've guided thousands of clients through the process of building a secure future in the United States — and we can do the same for you.",
+                hero_cta1: "Let's Talk About Your Case", hero_cta2: "Call (512) 300-0810",
+                hero_rating: "Top Rated", hero_bilingual: "Hablamos Español",
+                auth_1: "Over 20 Years of Legal Experience",
+                auth_2: "Thousands of Clients Guided to Success",
+                auth_3: "Fully Bilingual Legal Team (English & Spanish)",
+                about_tag: "Two Decades of Dedication",
+                about_title: "Honest Counsel. <em class='text-brand-navy not-italic'>Real Results.</em>",
+                about_p1: "When you come to us, you can count on an honest and straightforward assessment of your case. We'll explain your options clearly and walk you through each step — so you always know what's happening and what to expect.",
+                about_b1_title: "Honest Assessments", about_b1: "Honest and straightforward case assessments — no false promises, only clear and realistic guidance.",
+                about_b2_title: "Fully Bilingual Representation", about_b2: "Bilingual representation (fluent in Spanish) for clear, direct communication with every client.",
+                about_b3_title: "20+ Years of Experience", about_b3: "Over 20 years of dedicated experience guiding thousands of immigrants toward a secure life in the U.S.",
+                about_btn: "Schedule a Consultation",
+                serv_tag: "Immigration Services", serv_title: "Comprehensive Immigration Representation",
+                srv_1: "Family-Based Immigration", srv_1_desc: "Guiding you through Green Cards and family petitions to keep your loved ones together.",
+                srv_2: "Citizenship & Naturalization", srv_2_desc: "Navigating applications and certificates to grant you the peace of mind of U.S. citizenship.",
+                srv_3: "Humanitarian Relief", srv_3_desc: "Compassionate assistance with DACA, TPS, U-Visas, and VAWA self-petitions.",
+                srv_4: "Asylum Applications", srv_4_desc: "Dedicated advocacy for those seeking refuge and political asylum in the United States.",
+                srv_5: "Employment-Based Visas", srv_5_desc: "Assisting professionals with work permits and employment-based adjustments of status.",
+                srv_6: "Removal (Deportation) Defense", srv_6_desc: "Aggressive legal defense to fight removal proceedings and keep you in the United States.",
+                srv_cta: "Consultation",
+                team_tag: "Your Trusted Advocate", team_title: "Meet Attorney Michael Ponder",
+                team_1_title: "Founder & Immigration Attorney",
+                team_1_bio: "Attorney Ponder earned his B.A. in Spanish from Tulane University and graduated Magna Cum Laude from Southern University Law Center. He has been dedicated exclusively to immigration law since 2005, helping thousands of clients obtain visas, residency, citizenship, and asylum.",
+                team_1_focus: "Family Immigration, Naturalization & Humanitarian Visas",
+                team_1_lic: "Licensed in Texas (2014) & Louisiana (2003)",
+                team_1_aila: "Member, American Immigration Lawyers Association",
+                team_1_hover: "Practicing immigration law since 2005, Attorney Ponder speaks fluent Spanish to ensure direct, comfortable communication with every client he serves.",
+                team_btn: "Book a Consultation",
+                test_tag: "Client Testimonials", test_title: "What Clients Say",
+                test_1: '"Attorney Ponder gave us an honest and straightforward assessment of our case. We always knew exactly where we stood and what to expect next."',
+                test_1_sub: "Law Offices of Michael Ponder Client",
+                test_2: '"We were treated with care, diligence, and respect throughout the entire process. I can\'t recommend Attorney Ponder enough to anyone navigating immigration."',
+                test_2_sub: "Law Offices of Michael Ponder Client",
+                test_3: '"Timely, effective, and high-quality legal services. Attorney Ponder explained everything in Spanish and made this stressful process much easier."',
+                test_3_sub: "Law Offices of Michael Ponder Client",
+                contact_tag: "Take the First Step", contact_title: "Let's Talk About Your Case",
+                contact_trust: "Attorney Michael Ponder offers in-person, Zoom, and phone consultations to fit your schedule. When you come to us, you receive an honest, clear assessment — and full support every step of the way.",
+                contact_details: "Our Office",
+                contact_addr_label: "Address", contact_phone_label: "Phone", contact_email_label: "Email",
+                contact_whatsapp: "Chat on WhatsApp",
+                form_title: "Schedule Your Consultation", form_sub: "In-person, Zoom, or phone — your choice.",
+                form_name: "Full Name", form_phone: "Phone", form_email: "Email",
+                form_case: "Immigration Matter", form_select_default: "Select a service...",
+                form_mode: "Consultation Mode",
+                form_msg: "Brief Description", form_btn: "Let's Talk About Your Case",
+                form_legal: "No attorney-client relationship is formed until a formal agreement is signed.",
+                footer_sub: "Immigration Attorney · Austin, TX · Hablamos Español",
+                footer_links: "Quick Links", footer_privacy: "Privacy Policy",
+                footer_contact_head: "Contact",
+                footer_copy: "© 2026 Law Offices of Michael Ponder PLLC. All Rights Reserved. | Austin, Texas"
+            },
+            es: {
+                header_sub: "Austin, TX • Abogado de Inmigración",
+                nav_about: "Nosotros", nav_services: "Servicios", nav_team: "El Abogado",
+                nav_testimonials: "Reseñas", nav_contact: "Contacto", nav_cta: "Consulta Gratuita",
+                hero_badge: "Austin, Texas • Más de 20 Años de Experiencia",
+                hero_headline: "Encontrando soluciones reales a sus desafíos migratorios",
+                hero_subheadline: "Por más de 20 años, hemos guiado a miles de clientes a través del proceso de construir un futuro seguro en los Estados Unidos — y podemos hacer lo mismo por usted.",
+                hero_cta1: "Hablemos de Su Caso", hero_cta2: "Llamar (512) 300-0810",
+                hero_rating: "Mejor Calificado", hero_bilingual: "Hablamos Español",
+                auth_1: "Más de 20 Años de Experiencia Legal",
+                auth_2: "Miles de Clientes Guiados al Éxito",
+                auth_3: "Equipo Legal Completamente Bilingüe (Inglés y Español)",
+                about_tag: "Dos Décadas de Dedicación",
+                about_title: "Consejo Honesto. <em class='text-brand-navy not-italic'>Resultados Reales.</em>",
+                about_p1: "Cuando viene a nosotros, puede contar con una evaluación honesta y directa de su caso. Explicamos sus opciones con claridad y lo guiamos en cada paso — para que siempre sepa qué está pasando y qué esperar.",
+                about_b1_title: "Evaluaciones Honestas", about_b1: "Evaluaciones de casos honestas y directas — sin promesas falsas, solo orientación clara y realista.",
+                about_b2_title: "Representación Completamente Bilingüe", about_b2: "Representación bilingüe (habla español con fluidez) para una comunicación clara y directa con cada cliente.",
+                about_b3_title: "Más de 20 Años de Experiencia", about_b3: "Más de 20 años de experiencia dedicada guiando a miles de inmigrantes hacia una vida segura en los EE.UU.",
+                about_btn: "Programar una Consulta",
+                serv_tag: "Servicios de Inmigración", serv_title: "Representación Migratoria Integral",
+                srv_1: "Inmigración Familiar", srv_1_desc: "Guiándole a través de Green Cards y peticiones familiares para mantener a sus seres queridos juntos.",
+                srv_2: "Ciudadanía y Naturalización", srv_2_desc: "Navegando solicitudes y certificados para brindarle la tranquilidad de la ciudadanía estadounidense.",
+                srv_3: "Alivio Humanitario", srv_3_desc: "Asistencia compasiva con DACA, TPS, Visas U y autopeticiones VAWA.",
+                srv_4: "Solicitudes de Asilo", srv_4_desc: "Defensa dedicada para quienes buscan refugio y asilo político en los Estados Unidos.",
+                srv_5: "Visas de Empleo", srv_5_desc: "Asistiendo a profesionales con permisos de trabajo y ajustes de estatus basados en empleo.",
+                srv_6: "Defensa contra Deportación", srv_6_desc: "Defensa legal agresiva para combatir procedimientos de remoción y permanecer en los Estados Unidos.",
+                srv_cta: "Consulta",
+                team_tag: "Su Defensor de Confianza", team_title: "Conozca al Abogado Michael Ponder",
+                team_1_title: "Fundador y Abogado de Inmigración",
+                team_1_bio: "El Abogado Ponder obtuvo su Licenciatura en Español de la Universidad de Tulane y se graduó Magna Cum Laude del Southern University Law Center. Está dedicado exclusivamente al derecho migratorio desde 2005, ayudando a miles de clientes a obtener visas, residencia, ciudadanía y asilo.",
+                team_1_focus: "Inmigración Familiar, Naturalización y Visas Humanitarias",
+                team_1_lic: "Con licencia en Texas (2014) y Luisiana (2003)",
+                team_1_aila: "Miembro de la Asociación Americana de Abogados de Inmigración",
+                team_1_hover: "Practicando derecho migratorio desde 2005, el Abogado Ponder habla español con fluidez para garantizar una comunicación directa y cómoda con cada cliente que sirve.",
+                team_btn: "Reservar una Consulta",
+                test_tag: "Testimonios de Clientes", test_title: "Lo Que Dicen los Clientes",
+                test_1: '"El Abogado Ponder nos dio una evaluación honesta y directa de nuestro caso. Siempre supimos exactamente dónde estábamos y qué esperar."',
+                test_1_sub: "Cliente de Law Offices of Michael Ponder",
+                test_2: '"Fuimos tratados con cuidado, diligencia y respeto durante todo el proceso. No puedo recomendar lo suficiente al Abogado Ponder para cualquiera que navegue la inmigración."',
+                test_2_sub: "Cliente de Law Offices of Michael Ponder",
+                test_3: '"Servicios legales oportunos, efectivos y de alta calidad. El Abogado Ponder explicó todo en español y facilitó mucho este estresante proceso."',
+                test_3_sub: "Cliente de Law Offices of Michael Ponder",
+                contact_tag: "Da el Primer Paso", contact_title: "Hablemos de Su Caso",
+                contact_trust: "El Abogado Michael Ponder ofrece consultas en persona, por Zoom y por teléfono para adaptarse a su horario. Recibirá una evaluación honesta y clara — y apoyo completo en cada paso.",
+                contact_details: "Nuestra Oficina",
+                contact_addr_label: "Dirección", contact_phone_label: "Teléfono", contact_email_label: "Correo Electrónico",
+                contact_whatsapp: "Chat en WhatsApp",
+                form_title: "Programe su Consulta", form_sub: "En persona, por Zoom o por teléfono — usted elige.",
+                form_name: "Nombre Completo", form_phone: "Teléfono", form_email: "Correo Electrónico",
+                form_case: "Asunto Migratorio", form_select_default: "Seleccione un servicio...",
+                form_mode: "Modalidad de Consulta",
+                form_msg: "Descripción Breve", form_btn: "Hablemos de Su Caso",
+                form_legal: "No se forma ninguna relación abogado-cliente hasta que se firme un acuerdo formal.",
+                footer_sub: "Abogado de Inmigración · Austin, TX · Hablamos Español",
+                footer_links: "Enlaces Rápidos", footer_privacy: "Política de Privacidad",
+                footer_contact_head: "Contacto",
+                footer_copy: "© 2026 Law Offices of Michael Ponder PLLC. Todos los Derechos Reservados. | Austin, Texas"
+            }
+        };
+
+        const setLanguage = (lang) => {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                const t = translations[lang][key];
+                if (t !== undefined) el.innerHTML = t;
+            });
+            document.documentElement.lang = lang;
+            document.getElementById('btn-en').style.color = lang === 'en' ? '#C4A470' : '';
+            document.getElementById('btn-es').style.color = lang === 'es' ? '#C4A470' : '';
+        };
+    </script>
+</body>
+
+</html>
